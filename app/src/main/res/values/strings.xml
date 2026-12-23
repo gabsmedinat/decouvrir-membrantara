@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Decouvrir-Membrantara</string>
+    <string name="top_header_title">Découvrir Mémbrantara</string>
+    <string name="top_header_title_home">Découvrir\n Mémbrantara</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="choix_categorie_string">Choisissez une catégorie</string>
+
+    <!-- Titres par catégorie -->
+    <string name="CAFE">Cafés</string>
+    <string name="PARC">Parcs</string>
+    <string name="MUSEE">Musées</string>
+    <string name="RESTAURANT">Restaurants</string>
+
+    <!-- Images par Catégorie -->
+
+    <!-- Cafés -->
+    <string name="cafe_horizon_nord">Café Horizon Nord</string>
+    <string name="cafe_amalia">Café Amalia</string>
+    <string name="cafe_du_libraire">Café du Libraire</string>
+    <string name="cafe_morelle">Café Morelle</string>
+    <string name="cafe_cercle_cycliste">Le Cercle Cycliste</string>
+    <string name="cafe_petit_comptoir">Le Petit Comptoir</string>
+    <string name="cafe_leandre">Café Léandre</string>
+    <string name="cafe_lumiere">Café Lumière</string>
+    <string name="cafe_saint_aubin">Café Saint-Aubin</string>
+    <string name="cafe_saint_louis_du_port">Café Saint-Louis-du-Port</string>
+    <string name="cafe_tamarin">Café Tamarin</string>
+    <string name="cafe_serenite">Café Sérénité</string>
+    <string name="cafe_vallora">Café Vallora</string>
+
+    <!-- Musées -->
+    <string name="musee_arts_seraphin">Musée des Arts Séraphin</string>
+    <string name="musee_oasis_verte">Musée Oasis Verte</string>
+    <string name="musee_chateau_valmorin">Musée du Château Valmorin</string>
+    <string name="musee_lacombe">Musée Lacombe</string>
+    <string name="musee_pointe_du_ruisseau">Pointe-du-Ruisseau</string>
+
+    <!-- Parcs -->
+    <string name="parc_bois_clair">Parc Bois-Clair</string>
+    <string name="parc_cenotaphe_valmont">Cénotaphe de Valmont</string>
+    <string name="parc_des_renards">Parc des Renards</string>
+    <string name="parc_grand_quai_du_havre">Grand Quai du Havre</string>
+    <string name="parc_la_source">Parc La Source</string>
+    <string name="parc_des_chenes">Parc des Chênes</string>
+    <string name="parc_mont_vert">Parc du Mont-Vert</string>
+    <string name="parc_square_dorval">Square Dorval</string>
+    <string name="parc_vieux_port_valmont">Vieux-Port de Valmont</string>
+    <string name="parc_westfield">Parc Westfield</string>
+    <string name="place_du_marche">Place du Marché</string>
+    <string name="place_des_lumieres">Place des Lumières</string>
+    <string name="place_vauclair">Place Vauclair</string>
+    <string name="place_viane">Place Viane</string>
+    <string name="place_ville_neuve">Place Ville-Neuve</string>
+    <string name="galerie_commerce_valmont">Galerie du Commerce Valmont</string>
+
+    <!-- Restaurants -->
+    <string name="restaurant_giacomo">Trattoria Giacomo</string>
+    <string name="restaurant_la_glaciere">La Glacière</string>
+    <string name="restaurant_melodie">Bistro Mélodie</string>
+    <string name="restaurant_pizza_il_fuoco">Pizzeria Il Fuoco</string>
+    <string name="restaurant_cafe_reine">Café Reine</string>
+    <string name="restaurant_ruby_valmont">Ruby Valmont</string>
+    <string name="restaurant_saint_vivien">Boulangerie Saint-Vivien</string>
+</resources>

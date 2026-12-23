@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Couleur de fond -->
+    <path
+        android:fillColor="#F5EFE6"
+        android:pathData="M0,0h200v200h-200z" />
+
+    <!-- Logo: Ensemble à une scale de 1/3 -->
+    <group
+        android:pivotX="100"
+        android:pivotY="100"
+        android:scaleX="0.3333"
+        android:scaleY="0.3333">
+
+        <!-- Icone de carte -->
+        <path
+            android:fillColor="#B5654A"
+            android:pathData="M100,40 C75,40 58,58 58,82 C58,112 100,160 100,160 C100,160 142,112 142,82 C142,58 125,40 100,40 Z" />
+
+        <!-- Point intérieur -->
+        <path
+            android:fillColor="#F5EFE6"
+            android:pathData="M100,70 A16,16 0 1,0 100.01,70 Z" />
+
+        <!-- Base -->
+        <path
+            android:fillColor="#2E1A10"
+            android:pathData="M60,172h80v4h-80z" />
+    </group>
+</vector>
