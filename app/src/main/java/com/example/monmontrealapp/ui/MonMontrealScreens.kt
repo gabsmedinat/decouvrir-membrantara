@@ -483,7 +483,7 @@ fun RecommendationsDetail(
             )
 
             Text(
-                text = "• MONTRÉAL",
+                text = "• MEMBRANTARA",
                 style = MaterialTheme.typography.titleMedium.copy(fontSize = 24.sp),
                 color = colorResource(R.color.item_recommendation_text_color),
                 fontWeight = FontWeight.SemiBold,
